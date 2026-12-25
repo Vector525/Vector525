@@ -1,16 +1,19 @@
-## Hi there 👋
+# Good evening, I'm Vector525 🧪
 
-<!--
-**Vector525/Vector525** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer · Indonesian native, Ukrainian speaker
 
-Here are some ideas to get you started:
+> Mobile developer | JavaScript | baking
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I build with
+
+- Go & Docker, R, JavaScript, Go, C#, Zig, Haskell
+
+### Fun fact
+
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+### Spoken languages
+
+- Conversational Serbian
+
+_Always happy to talk shop._
